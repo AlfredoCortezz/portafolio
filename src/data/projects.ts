@@ -13,6 +13,7 @@ export const projects: Project[] = [
   {
     id: "portafolio-digital",
     title: "Portafolio Digital del Estudiante",
+    image: "/images/portafolio.png",
     description:
       "Plataforma Full Stack con arquitectura modular, autenticación vía Azure MSAL, CRUDs, DTOs y seeds. Frontend en Next.js/React/TypeScript, backend en NestJS con Prisma ORM y SQLite.",
     tags: [
@@ -28,21 +29,5 @@ export const projects: Project[] = [
     ],
     year: 2025,
     featured: true,
-  },
-  {
-    id: "mathbot",
-    title: "Mathbot",
-    description:
-      "Diseño cinemático y modelado paramétrico de trayectorias de robot utilizando MATLAB, con documentación técnica en LaTeX.",
-    tags: ["MATLAB", "LaTeX", "Modelado 3D", "Cinemática"],
-    year: 2024,
-  },
-  {
-    id: "electroimanes",
-    title: "Electroimán — Física Aplicada",
-    description:
-      "Diseño y construcción de electroimán con cálculos electromagnéticos rigurosos, documentación técnica y demostración práctica.",
-    tags: ["Física", "Ingeniería", "Cálculo", "Prototipado"],
-    year: 2024,
   },
 ];
